@@ -4,6 +4,7 @@ An independent weekly briefing on the multimedia silicon and on-device AI beat: 
 
 ## Editions
 
+- [30 November 2026](briefings/2026-11-30.md) — week of 23–29 November 2026
 - [23 November 2026](briefings/2026-11-23.md) — week of 16–22 November 2026
 - [16 November 2026](briefings/2026-11-16.md) — week of 9–15 November 2026
 - [9 November 2026](briefings/2026-11-09.md) — week of 2–8 November 2026
